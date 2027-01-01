@@ -1,215 +1,157 @@
 <!DOCTYPE html>
 <html lang="en">
-  <head>
-    <meta charset="UTF-8" />
-    <meta http-equiv="X-UA-Compatible" content="IE=edge" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>ErlanggaPro</title>
-    <link rel="stylesheet" href="style.css" />
-    <link
-      rel="stylesheet"
-      href="https://cdn.jsdelivr.net/npm/boxicons@latest/css/boxicons.min.css"
-    />
-  </head>
-  <body>
-    <!-- Navbar -->
-    <header>
-      <a class="logo">Porto.</a>
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Erlangga Rizal Mahendra</title>
+<meta name="claude:search" content="Personal portfolio website of a web developer and software engineer. Visitors light up a night city photo, browse projects on a laptop screen, restyle a name card with live CSS, drag certificates around a desk and write a message. Night blue and white with leaf green, in English and Indonesian.">
+<meta name="description" content="Portfolio of Erlangga Rizal Mahendra, web developer and software engineer: projects, skills, certificates and contact.">
+<meta property="og:title" content="Erlangga Rizal Mahendra, web developer">
+<meta property="og:description" content="Projects, skills and certificates you can play with.">
+<meta property="og:type" content="website">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400..800&display=swap">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<a class="skip" href="#portfolio" data-id="Langsung ke proyek">Skip to projects</a>
 
-      <div class="bx bx-menu" id="menu-icon"></div>
+<header>
+  <a class="logo" href="#home">Porto.</a>
+  <nav id="nav">
+    <a href="#about" data-id="Tentang">About</a>
+    <a href="#portfolio" data-id="Proyek">Portfolio</a>
+    <a href="#skills" data-id="Keahlian">Skills</a>
+    <a href="#certificates" data-id="Sertifikat">Certificates</a>
+    <a href="#services" data-id="Layanan">Services</a>
+  </nav>
+  <div class="tools">
+    <button id="lang" type="button" aria-label="Ganti ke Bahasa Indonesia">ID</button>
+    <button id="theme" type="button" aria-label="Switch light or dark mode">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M20 14.5A8.5 8.5 0 0 1 9.5 4a8.5 8.5 0 1 0 10.5 10.5Z"/></svg>
+    </button>
+    <button id="menu" type="button" aria-label="Menu" aria-expanded="false" aria-controls="nav">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 7h16M4 12h16M4 17h16"/></svg>
+    </button>
+  </div>
+</header>
 
-      <ul class="navbar">
-        <li><a href="#home">Home</a></li>
-        <li><a href="#about">About</a></li>
-        <li><a href="#skills">Skills</a></li>
-        <li><a href="#services">Services</a></li>
-        <li><a href="#portfolio">Portfolio</a></li>
-        <div class="bx bx-moon" id="darkmode"></div>
-      </ul>
-    </header>
-    <!-- Home -->
-
-    <section class="home" id="home">
-      <div class="social">
-        <a href="#"><i class="bx bxl-instagram"></i></a>
-        <a href="#"><i class="bx bxl-youtube"></i></a>
-        <a href="https://twitter.com/ErlanggaMahen12"
-          ><i class="bx bxl-twitter"></i
-        ></a>
-      </div>
-      <div class="home-img">
-        <img src="./Img/Pict_1.jpg" alt="" />
-      </div>
-      <div class="home-text">
-        <span>Hello, I'm</span>
-        <h1>Erlangga Rizal Mahendra</h1>
-        <h2>Web Development</h2>
-        <h2>Software Engineer</h2>
-      </div>
-    </section>
-    <!-- About -->
-    <section class="about" id="about">
-      <div class="heading">
-        <h2>About Me</h2>
-        <span>Introduction</span>
-      </div>
-      <!-- About Content -->
-      <div class="about-container">
-        <div class="about-img">
-          <img src="./Img/Pict_2.jpg" alt="" />
-        </div>
-        <div class="about-text">
-          <p>
-            Hello, my name is Erlangga Rizal Mahendra and i'm web dev and
-            software engineer my hobby is making website project and playing
-            games.I'm study at Bina Nusantara University.
-          </p>
-          <div class="information">
-            <!-- Box 1 -->
-            <div class="info-box">
-              <i class="bx bxs-user"></i>
-              <span>Erlangga Rizal Mahendra</span>
-            </div>
-            <!-- Box 2 -->
-            <div class="info-box">
-              <i class="bx bxs-envelope"></i>
-              <span>proffesorerlangga@gmail.com</span>
-            </div>
-          </div>
-        </div>
-      </div>
-    </section>
-    <!-- Skills -->
-    <section class="skills" id="skills">
-      <div class="heading">
-        <h2>Skills</h2>
-        <span>My Skills</span>
-      </div>
-      <!-- Skills Content -->
-      <div class="skills-container">
-        <div class="bars">
-          <!-- Box 1 -->
-          <div class="bars-box">
-            <h3>HTML</h3>
-            <span>94%</span>
-            <div class="light-bar"></div>
-            <div class="percent-bar html-bar"></div>
-          </div>
-          <!-- Box 2 -->
-          <div class="bars-box">
-            <h3>CSS</h3>
-            <span>84%</span>
-            <div class="light-bar"></div>
-            <div class="percent-bar css-bar"></div>
-          </div>
-          <!-- Box 3 -->
-          <div class="bars-box">
-            <h3>JavaScript</h3>
-            <span>74%</span>
-            <div class="light-bar"></div>
-            <div class="percent-bar js-bar"></div>
-          </div>
-          <!-- Box 4 -->
-          <div class="bars-box">
-            <h3>C</h3>
-            <span>80%</span>
-            <div class="light-bar"></div>
-            <div class="percent-bar react-bar"></div>
-          </div>
-
-          <!-- box 5 -->
-          <div class="bars-box">
-            <h3>Laravel</h3>
-            <span>60%</span>
-            <div class="light-bar"></div>
-            <div class="percent-bar react-bar"></div>
-          </div>
-        </div>
-        <div class="skills-img">
-          <img src="./Img/123.png" alt="" />
-        </div>
-      </div>
-    </section>
-    <!-- Services -->
-    <section class="services" id="services">
-      <div class="heading">
-        <h2>Services</h2>
-        <span>My Services</span>
-      </div>
-      <div class="services-content">
-        <!-- Box 1 -->
-        <div class="services-box">
-          <i class="bx bx-code-alt"></i>
-          <h3>Web Development</h3>
-        </div>
-        <!-- Box 2 -->
-        <div class="services-box">
-          <i class="bx bx-server"></i>
-          <h3>Backend Development</h3>
-        </div>
-        <!-- Box 3 -->
-        <div class="services-box">
-          <i class="bx bx-brush"></i>
-          <h3>UI/UX Design</h3>
-        </div>
-      </div>
-    </section>
-    <!-- Portfolio -->
-    <section class="portfolio" id="portfolio">
-      <div class="heading">
-        <h2>Portfolio</h2>
-        <span>My Recent Work</span>
-      </div>
-      <div class="portfolio-content">
-        <div class="portfolio-img">
-          <img src="./Img/Pro_1.png" alt="" />
-        </div>
-        <div class="portfolio-img">
-          <img src="./Img/Pro_2.png" alt="" />
-        </div>
-        <div class="portfolio-img">
-          <img src="./Img/Pro_3.png" alt="" />
-        </div>
-      </div>
-
-      <div class="heading">
-        <h2>Certificate</h2>
-        <span>My Certificate</span>
-      </div>
-      <div class="certificate-content">
-        <div class="certificate-img">
-          <img src="./Img/Cert_1.jpg" alt="" />
-        </div>
-        <div class="certificate-img">
-          <img src="./Img/Cert_2.jpg" alt="" />
-        </div>
-        <div class="certificate-img">
-          <img src="./Img/Cert_3.jpg" alt="" />
-        </div>
-      </div>
-    </section>
-
-    <!-- Footer -->
-    <div class="footer">
-      <h2>Find Me</h2>
-      <div class="footer-social">
-        <a href="https://www.facebook.com/erlangga.mahendra.3"
-          ><i class="bx bxl-facebook"></i
-        ></a>
-        <a href="https://github.com/Erlangga-stonks"
-          ><i class="bx bxl-github"></i
-        ></a>
-        <a href="https://www.linkedin.com/in/erlangga-mahendra-1ab95b1b4/"
-          ><i class="bx bxl-linkedin"></i
-        ></a>
-      </div>
+<main>
+<section class="hero" id="home">
+  <div class="photo" id="photo">
+    <img src="Img/hero-night.jpg" width="1500" height="2000" alt="Erlangga giving a thumbs up at a Jakarta roundabout at night">
+    <img class="lit" src="Img/hero-lit.jpg" width="1500" height="2000" alt="">
+  </div>
+  <div class="intro">
+    <p class="hello" data-id="Halo, saya">Hello, I'm</p>
+    <h1>Erlangga Rizal Mahendra</h1>
+    <p class="role" data-id="Web developer dan software engineer">Web developer and software engineer</p>
+    <div class="row">
+      <a class="btn" href="#portfolio" data-id="Lihat proyek saya">See my work</a>
+      <button class="btn ghost" id="lights" type="button" aria-pressed="false" data-id="Nyalakan kotanya">Light up the city</button>
     </div>
-    <!-- Copyright -->
-    <div class="copyright">
-      <p>
-        Create By <a href="">Erlangga Rizal Mahendra</a> | All Right Reserved.
-      </p>
+    <p class="hint" data-id="Gerakkan kursor atau jari di atas foto untuk menyinarinya.">Move your cursor or finger over the photo to shine a light.</p>
+  </div>
+</section>
+
+<section class="about" id="about">
+  <figure><img src="Img/about.jpg" width="1100" height="1467" loading="lazy" alt="Erlangga wearing glasses, a black mask and a blue BNCC lanyard"></figure>
+  <div>
+    <h2 data-id="Tentang saya">About me</h2>
+    <p class="lead" data-id="Saya web developer dan software engineer yang sedang menempuh S2 Teknik Elektro di Universitas Jember.">I'm a web developer and software engineer studying for a master's degree in Electrical Engineering at Universitas Jember.</p>
+    <p data-id="Sebelumnya saya kuliah di Bina Nusantara University. Hobi saya membuat proyek website dan bermain game.">Before that I studied at Bina Nusantara University. My hobbies are making website projects and playing games.</p>
+    <div class="mail">
+      <a href="mailto:proffesorerlangga@gmail.com">proffesorerlangga@gmail.com</a>
+      <button class="copy" type="button" data-copy="proffesorerlangga@gmail.com" data-id="Salin email">Copy email</button>
     </div>
-    <script src="script.js"></script>
-  </body>
+  </div>
+</section>
+
+<section class="work" id="portfolio">
+  <div class="head">
+    <h2 data-id="Proyek terbaru">My recent work</h2>
+    <p data-id="Pilih proyek, lalu ketuk titik di layar laptop.">Pick a project, then tap the dots on the laptop screen.</p>
+  </div>
+  <div class="stage">
+    <div class="tabs" id="tabs" role="tablist" aria-label="Projects"></div>
+    <div class="laptop" id="laptop">
+      <div class="lid"><i class="cam"></i>
+        <div class="screen" id="screen" role="tabpanel" aria-live="polite"></div>
+      </div>
+      <div class="base"><i></i></div>
+    </div>
+    <div class="note" id="note" aria-live="polite"></div>
+  </div>
+</section>
+
+<section class="skills" id="skills">
+  <div>
+    <h2 data-id="Keahlian saya">My skills</h2>
+    <ul class="bars" id="bars"></ul>
+  </div>
+  <div class="play">
+    <h3 data-id="Ubah kartu nama saya">Restyle my name card</h3>
+    <div class="bench"><div class="card" id="card"><b>Erlangga Rizal Mahendra</b><span>Web developer</span><small>github.com/Erlangga-stonks</small></div></div>
+    <div class="knobs">
+      <label for="k-round"><span data-id="Sudut">Corners</span><input id="k-round" type="range" min="0" max="60" value="18"></label>
+      <label for="k-turn"><span data-id="Putaran">Rotation</span><input id="k-turn" type="range" min="-20" max="20" value="-5"></label>
+      <label for="k-shade"><span data-id="Bayangan">Shadow</span><input id="k-shade" type="range" min="0" max="50" value="24"></label>
+      <label for="k-hue"><span data-id="Warna">Color</span><input id="k-hue" type="range" min="0" max="360" value="214"></label>
+    </div>
+    <pre id="css" tabindex="0" aria-label="Live CSS"></pre>
+    <div class="row">
+      <button class="btn small" id="shuffle" type="button" data-id="Acak">Shuffle</button>
+      <button class="btn small ghost" id="copycss" type="button" data-id="Salin CSS">Copy CSS</button>
+    </div>
+  </div>
+</section>
+
+<section class="certs" id="certificates">
+  <div class="head">
+    <h2 data-id="Sertifikat saya">My certificates</h2>
+    <p data-id="Geser kertasnya di meja, atau ketuk untuk membacanya.">Drag the papers around the desk, or tap one to read it.</p>
+  </div>
+  <div class="desk" id="desk"></div>
+  <ul class="list" id="certlist"></ul>
+</section>
+
+<section class="services" id="services">
+  <div>
+    <h2 data-id="Apa yang bisa saya bantu?">What can I build for you?</h2>
+    <p data-id="Pilih layanan dan pesannya tersusun sendiri.">Choose a service and the message writes itself.</p>
+    <div class="picks" id="picks"></div>
+  </div>
+  <div class="letter">
+    <label for="who" data-id="Nama Anda">Your name</label>
+    <input id="who" type="text" autocomplete="name">
+    <label for="msg" data-id="Pesan">Message</label>
+    <textarea id="msg" rows="8"></textarea>
+    <div class="row">
+      <a class="btn" id="send" href="mailto:proffesorerlangga@gmail.com" data-id="Buka di email">Open in email</a>
+      <button class="btn ghost" id="copymsg" type="button" data-id="Salin pesan">Copy message</button>
+    </div>
+  </div>
+</section>
+</main>
+
+<footer>
+  <h2 data-id="Temukan saya">Find me</h2>
+  <div class="links">
+    <a href="https://github.com/Erlangga-stonks" target="_blank" rel="noopener">GitHub</a>
+    <a href="https://www.linkedin.com/in/erlangga-mahendra-1ab95b1b4/" target="_blank" rel="noopener">LinkedIn</a>
+    <a href="https://www.instagram.com/erlanggarizalmahendra/" target="_blank" rel="noopener">Instagram</a>
+    <a href="https://twitter.com/ErlanggaMahen12" target="_blank" rel="noopener">Twitter</a>
+    <a href="https://www.facebook.com/erlangga.mahendra.3" target="_blank" rel="noopener">Facebook</a>
+  </div>
+  <p>© <span id="year">2027</span> Erlangga Rizal Mahendra</p>
+</footer>
+
+<dialog id="zoom" aria-label="Certificate">
+  <button type="button" id="close" aria-label="Close">×</button>
+  <img id="zimg" alt="">
+  <p id="zcap"></p>
+</dialog>
+<div id="toast" role="status"></div>
+<script src="script.js"></script>
+</body>
 </html>
