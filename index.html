@@ -4,7 +4,7 @@
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <title>Erlangga Rizal Mahendra</title>
-<meta name="claude:search" content="Personal portfolio website of a web developer and software engineer. Visitors light up a night city photo, browse projects on a laptop screen, restyle a name card with live CSS, drag certificates around a desk and write a message. Night blue and white with leaf green, in English and Indonesian.">
+<meta name="claude:search" content="Personal portfolio website of a web developer and software engineer. It opens with a loading screen where a 3D train in space departs on click. Visitors light up a night city photo, browse projects on a laptop screen, restyle a name card with live CSS, drag certificates around a desk and write a message. Night blue and white with leaf green, in English and Indonesian.">
 <meta name="description" content="Portfolio of Erlangga Rizal Mahendra, web developer and software engineer: projects, skills, certificates and contact.">
 <meta property="og:title" content="Erlangga Rizal Mahendra, web developer">
 <meta property="og:description" content="Projects, skills and certificates you can play with.">
@@ -12,8 +12,23 @@
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400..800&display=swap">
 <link rel="stylesheet" href="style.css">
+<link rel="stylesheet" href="intro.css">
+<noscript><style>#gate{display:none}</style></noscript>
 </head>
 <body>
+<div id="gate">
+  <canvas id="space" aria-hidden="true"></canvas>
+  <button id="skip" type="button" data-id="Lewati">Skip</button>
+  <div class="board">
+    <b>Erlangga Rizal Mahendra</b>
+    <span data-id="Kereta malam menuju portofolio saya">The night train to my portfolio</span>
+    <div class="ticket">
+      <div class="track"><span><span data-id="Memuat">Loading</span> <span id="pct">0</span>%</span><i id="bar"></i></div>
+      <button id="go" type="button" data-id="Klik untuk berangkat">Click to depart</button>
+    </div>
+  </div>
+  <div id="flash"></div>
+</div>
 <a class="skip" href="#portfolio" data-id="Langsung ke proyek">Skip to projects</a>
 
 <header>
@@ -143,6 +158,7 @@
     <a href="https://twitter.com/ErlanggaMahen12" target="_blank" rel="noopener">Twitter</a>
     <a href="https://www.facebook.com/erlangga.mahendra.3" target="_blank" rel="noopener">Facebook</a>
   </div>
+  <button id="again" type="button" data-id="Naik keretanya lagi">Ride the train again</button>
   <p>© <span id="year">2027</span> Erlangga Rizal Mahendra</p>
 </footer>
 
@@ -153,5 +169,6 @@
 </dialog>
 <div id="toast" role="status"></div>
 <script src="script.js"></script>
+<script src="intro.js"></script>
 </body>
 </html>
